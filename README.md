@@ -1,4 +1,4 @@
-# Flight Ticket Pricing and Market Analysis Using SQL Server
+# Flight Ticket Pricing and Market Analysis Using SQL Server | Business Intelligence Project
 
 **An End-to-End SQL Business Intelligence Project | Aviation Industry**
 
